@@ -1,0 +1,10 @@
+India Retail Sales & Profitability Analytics
+
+Raw rows: 5,000
+Cleaned rows: 4,978
+Excluded rows: 22
+Net revenue INR: 53,805,070.12
+Profit INR: 13,735,750.67
+Profit margin: 25.5287%
+
+Data is synthetic and generated for portfolio practice; it does not represent a real company or customer.
